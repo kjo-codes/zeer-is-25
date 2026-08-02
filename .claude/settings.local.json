@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(git --version)",
+      "Read(//Users/kajolkabiraj/**)",
+      "Read(//Users/kajolkabiraj/.nvm/versions/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/kajolkabiraj/.volta/**)",
+      "Bash(brew install *)"
+    ]
+  }
+}
