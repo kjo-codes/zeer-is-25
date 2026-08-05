@@ -132,23 +132,23 @@ export const DAYS = [
     day: 7,
     draft: false,
     message:
-      "I love watching you do what you're good at. Whatever's in your hands, you go all in, take responsibility and completely do justice to it. I admire you so much for that",
-    word: 'Meraki',
-    phonetic: 'meh-RAH-kee',
-    part: 'noun',
-    origin: 'Greek, μεράκι',
-    meaning: 'Doing something with soul, creativity, and love — leaving a piece of yourself in it.',
-  },
-  {
-    day: 8,
-    draft: false,
-    message:
       "I love you in a way that would worry a therapist and thrill a poet — entirely, inconveniently, far past what could be called reasonable. I gave up loving you in moderation a long time ago. It was never a battle I was going to win.",
     word: 'Ineluctable',
     phonetic: 'in-ih-LUK-tuh-buhl',
     part: 'adjective',
     origin: 'Latin, ineluctabilis — "unable to be struggled out of"',
     meaning: 'Impossible to escape or resist; inevitable in the way a tide is inevitable.',
+  },
+  {
+    day: 8,
+    draft: false,
+    message:
+      "I like who I am when I'm with you. Softer, sillier, less afraid of getting it wrong. You make my life so much easier — my mind is at peace when I know I can depend on my man.",
+    word: 'Meliorism',
+    phonetic: 'MEEL-yuh-riz-um',
+    part: 'noun',
+    origin: 'Latin, melior — "better"',
+    meaning: 'The belief that the world can be made better by human effort — and by the right person beside you.',
   },
   {
     day: 9,
